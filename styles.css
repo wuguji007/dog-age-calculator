@@ -1,0 +1,99 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Noto Sans TC", sans-serif;
+  background-image: url("https://images.unsplash.com/photo-1600077106724-946750eeaf3c?q=80&w=2940&auto=format&fit=crop");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  backdrop-filter: blur(2px);
+}
+
+.calculator {
+  width: 360px;
+  margin: 80px auto;
+  padding: 24px;
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+label {
+  font-size: 15px;
+  display: block;
+  margin-top: 10px;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  font-size: 15px;
+}
+
+button {
+  width: 100%;
+  margin-top: 16px;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #f7b955;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #e2a849;
+}
+
+#result {
+  margin-top: 20px;
+  font-size: 17px;
+  line-height: 1.6;
+  white-space: pre-line;
+}
+
+
+/* 保留你原有的 corgi-logo 設定 */
+.circle-logo {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.9);   /* 柔光效果 */
+  border: 2px solid rgba(255, 180, 120, 0.45); /* 淡淡的日系橘色系邊框 */
+  box-shadow: 
+    0 4px 12px rgba(0,0,0,0.12),          /* 外部陰影 */
+    inset 0 0 18px rgba(255,200,150,0.25); /* 柔光般的內陰影 */
+  
+  display: flex;
+  margin: 0 auto;
+  justify-content: center;
+  align-items: center;
+
+  /* ⭐ 輕微晃動跳動動畫 */
+  animation: floatBounce 3.5s ease-in-out infinite;
+
+}
+
+/* 讓狗狗頭像填滿框框 */
+.circle-logo img {
+  width: 150%;
+  height: 150%;
+  object-fit: contain;
+}
+
+
+/* 動畫 keyframes */
+@keyframes floatBounce {
+  0%   { transform: translateY(0px) scale(1); }
+  50%  { transform: translateY(-6px) scale(1.03); }
+  100% { transform: translateY(0px) scale(1); }
+}
